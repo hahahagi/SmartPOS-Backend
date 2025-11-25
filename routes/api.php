@@ -17,6 +17,7 @@ use Illuminate\Support\Facades\Route;
 
 // Public routes
 Route::post('/login', [AuthController::class, 'login']);
+Route::post('/register', [AuthController::class, 'register']);
 
 // Protected routes
 Route::middleware('auth:sanctum')->group(function () {
@@ -47,8 +48,8 @@ Route::middleware('auth:sanctum')->group(function () {
     // Transactions
     Route::get('/transactions', [TransactionController::class, 'index']);
     Route::post('/transactions', [TransactionController::class, 'store']);
-    Route::get('/transactions/{id}', [TransactionController::class, 'show']);
     Route::get('/transactions/today', [TransactionController::class, 'todayTransactions']);
+    Route::get('/transactions/{id}', [TransactionController::class, 'show']);
 
     // Reports
     Route::get('/reports/daily', [ReportController::class, 'dailyReport']);

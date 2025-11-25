@@ -1,0 +1,23 @@
+### Register
+POST http://127.0.0.1:8000/api/register
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Hagi Sugara Putra",
+    "email": "admin@gmail.com",
+    "password": "admin123",
+    "password_confirmation": "admin123",
+    "role": "admin",
+    "is_active": 1
+}
+
+### Login
+POST http://127.0.0.1:8000/api/login
+Content-Type: application/json
+Accept: application/json
+
+{
+    "email": "hagi.sugara@gmail.com",
+    "password": "password123"
+}
